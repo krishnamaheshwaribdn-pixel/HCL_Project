@@ -1,0 +1,14 @@
+student_id,student_name,department,avg_pct,performance_rank
+STU133,Student 133,IT,98.0,1
+STU125,Student 125,CSE,95.6,2
+STU139,Student 139,IT,95.6,2
+STU066,Student 066,CSE,94.4,3
+STU167,Student 167,CSE,93.4,4
+STU123,Student 123,AIML,92.8,5
+STU194,Student 194,AIML,92.6,6
+STU039,Student 039,AIML,91.2,7
+STU135,Student 135,ECE,89.4,8
+STU169,Student 169,CSE,89.4,8
+STU095,Student 095,AIML,88.2,9
+STU173,Student 173,IT,88.0,10
+STU177,Student 177,ECE,88.0,10

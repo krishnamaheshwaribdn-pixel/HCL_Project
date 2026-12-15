@@ -1,0 +1,323 @@
+student_id,subject_id,classes_held,classes_attended,attendance_valid,attendance_pct,student_name,department,section,semester,enrollment_year,subject_name
+STU110,MA401,40,14,True,35.0,Student 110,CSE,C,4,2025,Probability and Statistics
+STU093,CS402,36,14,True,38.89,Student 093,IT,B,4,2025,Database Management Systems
+STU158,CS403,40,16,True,40.0,Student 158,CSE,B,4,2025,Operating Systems
+STU184,CS403,50,21,True,42.0,Student 184,ECE,C,4,2025,Operating Systems
+STU059,MA401,50,21,True,42.0,Student 059,AIML,C,4,2025,Probability and Statistics
+STU098,MA401,40,17,True,42.5,Student 098,AIML,C,4,2025,Probability and Statistics
+STU197,CS403,48,21,True,43.75,Student 197,AIML,A,4,2025,Operating Systems
+STU015,CS402,48,21,True,43.75,Student 015,ECE,B,4,2025,Database Management Systems
+STU064,CS401,45,20,True,44.44,Student 064,ECE,C,4,2025,Data Structures
+STU029,CS402,50,23,True,46.0,Student 029,AIML,B,4,2025,Database Management Systems
+STU117,CS401,45,21,True,46.67,Student 117,IT,A,4,2025,Data Structures
+STU113,CS401,40,19,True,47.5,Student 113,ECE,C,4,2025,Data Structures
+STU021,CS401,40,19,True,47.5,Student 021,IT,A,4,2025,Data Structures
+STU188,MA401,40,19,True,47.5,Student 188,CSE,B,4,2025,Probability and Statistics
+STU141,CS403,48,23,True,47.92,Student 141,ECE,C,4,2025,Operating Systems
+STU050,MA401,50,25,True,50.0,Student 050,ECE,A,4,2025,Probability and Statistics
+STU114,CS403,48,24,True,50.0,Student 114,CSE,C,4,2025,Operating Systems
+STU017,HU401,42,21,True,50.0,Student 017,AIML,B,4,2025,Professional Communication
+STU007,HU401,45,23,True,51.11,Student 007,CSE,A,4,2025,Professional Communication
+STU088,HU401,45,23,True,51.11,Student 088,ECE,C,4,2025,Professional Communication
+STU113,HU401,48,25,True,52.08,Student 113,ECE,C,4,2025,Professional Communication
+STU100,HU401,40,21,True,52.5,Student 100,CSE,C,4,2025,Professional Communication
+STU130,MA401,40,21,True,52.5,Student 130,ECE,A,4,2025,Probability and Statistics
+STU128,HU401,40,21,True,52.5,Student 128,ECE,B,4,2025,Professional Communication
+STU178,CS401,40,21,True,52.5,Student 178,CSE,A,4,2025,Data Structures
+STU168,CS402,40,21,True,52.5,Student 168,IT,C,4,2025,Database Management Systems
+STU004,CS402,36,19,True,52.78,Student 004,CSE,C,4,2025,Database Management Systems
+STU005,CS401,36,19,True,52.78,Student 005,CSE,C,4,2025,Data Structures
+STU003,CS403,36,19,True,52.78,Student 003,AIML,A,4,2025,Operating Systems
+STU158,HU401,36,19,True,52.78,Student 158,CSE,B,4,2025,Professional Communication
+STU025,CS402,36,19,True,52.78,Student 025,IT,C,4,2025,Database Management Systems
+STU007,CS403,36,19,True,52.78,Student 007,CSE,A,4,2025,Operating Systems
+STU139,CS403,36,19,True,52.78,Student 139,IT,A,4,2025,Operating Systems
+STU004,CS401,45,24,True,53.33,Student 004,CSE,C,4,2025,Data Structures
+STU005,CS402,45,24,True,53.33,Student 005,CSE,C,4,2025,Database Management Systems
+STU096,CS402,45,24,True,53.33,Student 096,CSE,B,4,2025,Database Management Systems
+STU110,HU401,45,24,True,53.33,Student 110,CSE,C,4,2025,Professional Communication
+STU136,CS402,45,24,True,53.33,Student 136,AIML,B,4,2025,Database Management Systems
+STU007,CS402,50,27,True,54.0,Student 007,CSE,A,4,2025,Database Management Systems
+STU001,CS402,50,27,True,54.0,Student 001,CSE,A,4,2025,Database Management Systems
+STU091,CS403,50,27,True,54.0,Student 091,AIML,C,4,2025,Operating Systems
+STU002,CS401,50,27,True,54.0,Student 002,IT,A,4,2025,Data Structures
+STU186,HU401,48,26,True,54.17,Student 186,CSE,C,4,2025,Professional Communication
+STU117,MA401,48,26,True,54.17,Student 117,IT,A,4,2025,Probability and Statistics
+STU004,CS403,48,26,True,54.17,Student 004,CSE,C,4,2025,Operating Systems
+STU002,CS403,48,26,True,54.17,Student 002,IT,A,4,2025,Operating Systems
+STU002,CS402,42,23,True,54.76,Student 002,IT,A,4,2025,Database Management Systems
+STU003,CS401,42,23,True,54.76,Student 003,AIML,A,4,2025,Data Structures
+STU005,CS403,42,23,True,54.76,Student 005,CSE,C,4,2025,Operating Systems
+STU127,CS401,42,23,True,54.76,Student 127,AIML,A,4,2025,Data Structures
+STU106,HU401,42,23,True,54.76,Student 106,AIML,C,4,2025,Professional Communication
+STU183,CS402,42,23,True,54.76,Student 183,ECE,C,4,2025,Database Management Systems
+STU001,CS401,42,23,True,54.76,Student 001,CSE,A,4,2025,Data Structures
+STU006,CS402,42,23,True,54.76,Student 006,ECE,A,4,2025,Database Management Systems
+STU008,CS401,42,23,True,54.76,Student 008,AIML,A,4,2025,Data Structures
+STU006,CS401,42,23,True,54.76,Student 006,ECE,A,4,2025,Data Structures
+STU001,CS403,42,23,True,54.76,Student 001,CSE,A,4,2025,Operating Systems
+STU008,CS402,40,22,True,55.0,Student 008,AIML,A,4,2025,Database Management Systems
+STU007,CS401,40,22,True,55.0,Student 007,CSE,A,4,2025,Data Structures
+STU006,CS403,40,22,True,55.0,Student 006,ECE,A,4,2025,Operating Systems
+STU094,CS401,40,22,True,55.0,Student 094,ECE,A,4,2025,Data Structures
+STU003,CS402,40,22,True,55.0,Student 003,AIML,A,4,2025,Database Management Systems
+STU008,CS403,40,22,True,55.0,Student 008,AIML,A,4,2025,Operating Systems
+STU065,CS402,40,22,True,55.0,Student 065,IT,C,4,2025,Database Management Systems
+STU066,HU401,36,20,True,55.56,Student 066,CSE,C,4,2025,Professional Communication
+STU175,CS402,36,20,True,55.56,Student 175,IT,A,4,2025,Database Management Systems
+STU187,CS402,36,20,True,55.56,Student 187,AIML,C,4,2025,Database Management Systems
+STU117,CS402,45,25,True,55.56,Student 117,IT,A,4,2025,Database Management Systems
+STU044,CS401,36,20,True,55.56,Student 044,AIML,A,4,2025,Data Structures
+STU027,CS402,36,20,True,55.56,Student 027,AIML,C,4,2025,Database Management Systems
+STU032,CS403,45,25,True,55.56,Student 032,IT,B,4,2025,Operating Systems
+STU102,CS402,48,27,True,56.25,Student 102,CSE,A,4,2025,Database Management Systems
+STU156,CS402,48,27,True,56.25,Student 156,IT,B,4,2025,Database Management Systems
+STU091,MA401,42,24,True,57.14,Student 091,AIML,C,4,2025,Probability and Statistics
+STU177,HU401,42,24,True,57.14,Student 177,ECE,B,4,2025,Professional Communication
+STU074,CS401,42,24,True,57.14,Student 074,AIML,C,4,2025,Data Structures
+STU164,CS403,42,24,True,57.14,Student 164,IT,A,4,2025,Operating Systems
+STU077,CS403,42,24,True,57.14,Student 077,AIML,A,4,2025,Operating Systems
+STU033,CS401,42,24,True,57.14,Student 033,IT,A,4,2025,Data Structures
+STU181,CS402,40,23,True,57.5,Student 181,IT,A,4,2025,Database Management Systems
+STU118,CS403,40,23,True,57.5,Student 118,AIML,A,4,2025,Operating Systems
+STU092,CS403,40,23,True,57.5,Student 092,IT,B,4,2025,Operating Systems
+STU025,HU401,45,26,True,57.78,Student 025,IT,C,4,2025,Professional Communication
+STU080,HU401,45,26,True,57.78,Student 080,IT,B,4,2025,Professional Communication
+STU149,CS401,45,26,True,57.78,Student 149,CSE,C,4,2025,Data Structures
+STU134,CS401,50,29,True,58.0,Student 134,IT,B,4,2025,Data Structures
+STU063,MA401,50,29,True,58.0,Student 063,ECE,C,4,2025,Probability and Statistics
+STU087,CS402,50,29,True,58.0,Student 087,AIML,A,4,2025,Database Management Systems
+STU109,CS402,36,21,True,58.33,Student 109,AIML,A,4,2025,Database Management Systems
+STU092,CS401,48,28,True,58.33,Student 092,IT,B,4,2025,Data Structures
+STU133,MA401,36,21,True,58.33,Student 133,IT,B,4,2025,Probability and Statistics
+STU167,CS403,36,21,True,58.33,Student 167,CSE,C,4,2025,Operating Systems
+STU165,CS401,48,28,True,58.33,Student 165,ECE,C,4,2025,Data Structures
+STU035,HU401,42,25,True,59.52,Student 035,AIML,C,4,2025,Professional Communication
+STU165,CS403,42,25,True,59.52,Student 165,ECE,C,4,2025,Operating Systems
+STU080,CS401,45,27,True,60.0,Student 080,IT,B,4,2025,Data Structures
+STU015,MA401,40,24,True,60.0,Student 015,ECE,B,4,2025,Probability and Statistics
+STU012,HU401,48,29,True,60.42,Student 012,ECE,C,4,2025,Professional Communication
+STU189,CS403,48,29,True,60.42,Student 189,AIML,B,4,2025,Operating Systems
+STU100,CS402,48,29,True,60.42,Student 100,CSE,C,4,2025,Database Management Systems
+STU109,CS401,48,29,True,60.42,Student 109,AIML,A,4,2025,Data Structures
+STU005,MA401,36,22,True,61.11,Student 005,CSE,C,4,2025,Probability and Statistics
+STU058,CS402,36,22,True,61.11,Student 058,CSE,A,4,2025,Database Management Systems
+STU070,MA401,36,22,True,61.11,Student 070,IT,B,4,2025,Probability and Statistics
+STU126,HU401,36,22,True,61.11,Student 126,CSE,A,4,2025,Professional Communication
+STU138,HU401,36,22,True,61.11,Student 138,CSE,C,4,2025,Professional Communication
+STU099,CS403,42,26,True,61.9,Student 099,AIML,A,4,2025,Operating Systems
+STU188,HU401,42,26,True,61.9,Student 188,CSE,B,4,2025,Professional Communication
+STU168,CS401,42,26,True,61.9,Student 168,IT,C,4,2025,Data Structures
+STU010,CS401,50,31,True,62.0,Student 010,AIML,C,4,2025,Data Structures
+STU038,HU401,45,28,True,62.22,Student 038,AIML,C,4,2025,Professional Communication
+STU139,CS401,45,28,True,62.22,Student 139,IT,A,4,2025,Data Structures
+STU176,CS402,45,28,True,62.22,Student 176,IT,C,4,2025,Database Management Systems
+STU189,MA401,45,28,True,62.22,Student 189,AIML,B,4,2025,Probability and Statistics
+STU144,HU401,48,30,True,62.5,Student 144,CSE,C,4,2025,Professional Communication
+STU019,MA401,48,30,True,62.5,Student 019,ECE,A,4,2025,Probability and Statistics
+STU082,MA401,40,25,True,62.5,Student 082,IT,B,4,2025,Probability and Statistics
+STU094,CS402,48,30,True,62.5,Student 094,ECE,A,4,2025,Database Management Systems
+STU094,MA401,40,25,True,62.5,Student 094,ECE,A,4,2025,Probability and Statistics
+STU132,MA401,48,30,True,62.5,Student 132,CSE,B,4,2025,Probability and Statistics
+STU071,HU401,48,30,True,62.5,Student 071,AIML,B,4,2025,Professional Communication
+STU085,CS401,48,30,True,62.5,Student 085,CSE,A,4,2025,Data Structures
+STU176,CS403,48,30,True,62.5,Student 176,IT,C,4,2025,Operating Systems
+STU036,CS403,36,23,True,63.89,Student 036,IT,C,4,2025,Operating Systems
+STU198,CS402,36,23,True,63.89,Student 198,AIML,A,4,2025,Database Management Systems
+STU119,MA401,36,23,True,63.89,Student 119,AIML,C,4,2025,Probability and Statistics
+STU070,CS403,50,32,True,64.0,Student 070,IT,B,4,2025,Operating Systems
+STU187,CS401,42,27,True,64.29,Student 187,AIML,C,4,2025,Data Structures
+STU195,CS402,42,27,True,64.29,Student 195,CSE,B,4,2025,Database Management Systems
+STU092,CS402,42,27,True,64.29,Student 092,IT,B,4,2025,Database Management Systems
+STU148,CS402,45,29,True,64.44,Student 148,AIML,C,4,2025,Database Management Systems
+STU172,CS402,45,29,True,64.44,Student 172,AIML,B,4,2025,Database Management Systems
+STU024,CS402,45,29,True,64.44,Student 024,CSE,C,4,2025,Database Management Systems
+STU093,HU401,45,29,True,64.44,Student 093,IT,B,4,2025,Professional Communication
+STU059,HU401,45,29,True,64.44,Student 059,AIML,C,4,2025,Professional Communication
+STU086,HU401,45,29,True,64.44,Student 086,ECE,A,4,2025,Professional Communication
+STU023,MA401,45,29,True,64.44,Student 023,CSE,B,4,2025,Probability and Statistics
+STU073,CS402,48,31,True,64.58,Student 073,IT,C,4,2025,Database Management Systems
+STU152,CS401,40,26,True,65.0,Student 152,AIML,C,4,2025,Data Structures
+STU132,CS401,40,26,True,65.0,Student 132,CSE,B,4,2025,Data Structures
+STU060,CS403,40,26,True,65.0,Student 060,AIML,C,4,2025,Operating Systems
+STU057,CS401,40,26,True,65.0,Student 057,ECE,A,4,2025,Data Structures
+STU190,CS403,40,26,True,65.0,Student 190,AIML,A,4,2025,Operating Systems
+STU183,CS403,40,26,True,65.0,Student 183,ECE,C,4,2025,Operating Systems
+STU137,CS401,50,33,True,66.0,Student 137,AIML,A,4,2025,Data Structures
+STU014,HU401,50,33,True,66.0,Student 014,AIML,C,4,2025,Professional Communication
+STU184,CS401,50,33,True,66.0,Student 184,ECE,C,4,2025,Data Structures
+STU043,HU401,50,33,True,66.0,Student 043,IT,A,4,2025,Professional Communication
+STU192,CS402,50,33,True,66.0,Student 192,CSE,B,4,2025,Database Management Systems
+STU156,HU401,45,30,True,66.67,Student 156,IT,B,4,2025,Professional Communication
+STU129,CS402,48,32,True,66.67,Student 129,ECE,A,4,2025,Database Management Systems
+STU143,CS403,42,28,True,66.67,Student 143,CSE,A,4,2025,Operating Systems
+STU109,CS403,48,32,True,66.67,Student 109,AIML,A,4,2025,Operating Systems
+STU128,CS403,48,32,True,66.67,Student 128,ECE,B,4,2025,Operating Systems
+STU125,CS403,48,32,True,66.67,Student 125,CSE,A,4,2025,Operating Systems
+STU106,CS402,36,24,True,66.67,Student 106,AIML,C,4,2025,Database Management Systems
+STU199,MA401,36,24,True,66.67,Student 199,ECE,A,4,2025,Probability and Statistics
+STU136,CS401,42,28,True,66.67,Student 136,AIML,B,4,2025,Data Structures
+STU155,HU401,42,28,True,66.67,Student 155,AIML,C,4,2025,Professional Communication
+STU154,CS402,36,24,True,66.67,Student 154,IT,B,4,2025,Database Management Systems
+STU170,CS402,48,32,True,66.67,Student 170,IT,A,4,2025,Database Management Systems
+STU095,CS402,45,30,True,66.67,Student 095,AIML,A,4,2025,Database Management Systems
+STU110,CS403,36,24,True,66.67,Student 110,CSE,C,4,2025,Operating Systems
+STU087,CS401,42,28,True,66.67,Student 087,AIML,A,4,2025,Data Structures
+STU015,HU401,42,28,True,66.67,Student 015,ECE,B,4,2025,Professional Communication
+STU179,CS402,45,30,True,66.67,Student 179,ECE,B,4,2025,Database Management Systems
+STU163,HU401,48,32,True,66.67,Student 163,AIML,B,4,2025,Professional Communication
+STU073,CS401,45,30,True,66.67,Student 073,IT,C,4,2025,Data Structures
+STU086,CS401,36,24,True,66.67,Student 086,ECE,A,4,2025,Data Structures
+STU037,CS401,45,30,True,66.67,Student 037,CSE,C,4,2025,Data Structures
+STU028,CS401,45,30,True,66.67,Student 028,CSE,A,4,2025,Data Structures
+STU039,CS402,45,30,True,66.67,Student 039,AIML,A,4,2025,Database Management Systems
+STU050,CS401,48,32,True,66.67,Student 050,ECE,A,4,2025,Data Structures
+STU190,CS401,36,24,True,66.67,Student 190,AIML,A,4,2025,Data Structures
+STU057,CS402,48,32,True,66.67,Student 057,ECE,A,4,2025,Database Management Systems
+STU010,CS403,40,27,True,67.5,Student 010,AIML,C,4,2025,Operating Systems
+STU035,MA401,40,27,True,67.5,Student 035,AIML,C,4,2025,Probability and Statistics
+STU026,HU401,40,27,True,67.5,Student 026,IT,C,4,2025,Professional Communication
+STU082,CS401,40,27,True,67.5,Student 082,IT,B,4,2025,Data Structures
+STU185,MA401,40,27,True,67.5,Student 185,CSE,A,4,2025,Probability and Statistics
+STU126,MA401,40,27,True,67.5,Student 126,CSE,A,4,2025,Probability and Statistics
+STU106,MA401,40,27,True,67.5,Student 106,AIML,C,4,2025,Probability and Statistics
+STU148,CS401,40,27,True,67.5,Student 148,AIML,C,4,2025,Data Structures
+STU086,CS402,40,27,True,67.5,Student 086,ECE,A,4,2025,Database Management Systems
+STU058,HU401,40,27,True,67.5,Student 058,CSE,A,4,2025,Professional Communication
+STU160,CS403,40,27,True,67.5,Student 160,AIML,C,4,2025,Operating Systems
+STU084,CS402,40,27,True,67.5,Student 084,AIML,C,4,2025,Database Management Systems
+STU075,CS401,40,27,True,67.5,Student 075,CSE,C,4,2025,Data Structures
+STU156,CS403,50,34,True,68.0,Student 156,IT,B,4,2025,Operating Systems
+STU120,MA401,50,34,True,68.0,Student 120,ECE,A,4,2025,Probability and Statistics
+STU076,CS403,48,33,True,68.75,Student 076,IT,C,4,2025,Operating Systems
+STU055,MA401,48,33,True,68.75,Student 055,ECE,B,4,2025,Probability and Statistics
+STU172,MA401,48,33,True,68.75,Student 172,AIML,B,4,2025,Probability and Statistics
+STU193,CS401,45,31,True,68.89,Student 193,AIML,C,4,2025,Data Structures
+STU147,MA401,45,31,True,68.89,Student 147,CSE,C,4,2025,Probability and Statistics
+STU125,CS402,45,31,True,68.89,Student 125,CSE,A,4,2025,Database Management Systems
+STU011,CS401,45,31,True,68.89,Student 011,ECE,A,4,2025,Data Structures
+STU069,HU401,45,31,True,68.89,Student 069,IT,A,4,2025,Professional Communication
+STU044,CS403,45,31,True,68.89,Student 044,AIML,A,4,2025,Operating Systems
+STU028,CS402,45,31,True,68.89,Student 028,CSE,A,4,2025,Database Management Systems
+STU115,CS401,45,31,True,68.89,Student 115,CSE,A,4,2025,Data Structures
+STU113,CS402,45,31,True,68.89,Student 113,ECE,C,4,2025,Database Management Systems
+STU103,CS402,45,31,True,68.89,Student 103,IT,A,4,2025,Database Management Systems
+STU140,CS402,45,31,True,68.89,Student 140,CSE,C,4,2025,Database Management Systems
+STU150,HU401,42,29,True,69.05,Student 150,CSE,B,4,2025,Professional Communication
+STU096,HU401,42,29,True,69.05,Student 096,CSE,B,4,2025,Professional Communication
+STU144,CS403,42,29,True,69.05,Student 144,CSE,C,4,2025,Operating Systems
+STU133,CS401,42,29,True,69.05,Student 133,IT,B,4,2025,Data Structures
+STU102,CS401,42,29,True,69.05,Student 102,CSE,A,4,2025,Data Structures
+STU175,MA401,42,29,True,69.05,Student 175,IT,A,4,2025,Probability and Statistics
+STU079,MA401,42,29,True,69.05,Student 079,CSE,C,4,2025,Probability and Statistics
+STU075,MA401,42,29,True,69.05,Student 075,CSE,C,4,2025,Probability and Statistics
+STU158,CS401,42,29,True,69.05,Student 158,CSE,B,4,2025,Data Structures
+STU105,MA401,42,29,True,69.05,Student 105,ECE,A,4,2025,Probability and Statistics
+STU021,CS403,36,25,True,69.44,Student 021,IT,A,4,2025,Operating Systems
+STU094,HU401,36,25,True,69.44,Student 094,ECE,A,4,2025,Professional Communication
+STU150,CS401,36,25,True,69.44,Student 150,CSE,B,4,2025,Data Structures
+STU151,CS402,36,25,True,69.44,Student 151,IT,B,4,2025,Database Management Systems
+STU055,CS402,36,25,True,69.44,Student 055,ECE,B,4,2025,Database Management Systems
+STU025,CS403,40,28,True,70.0,Student 025,IT,C,4,2025,Operating Systems
+STU034,HU401,40,28,True,70.0,Student 034,IT,B,4,2025,Professional Communication
+STU045,MA401,40,28,True,70.0,Student 045,IT,B,4,2025,Probability and Statistics
+STU041,CS403,50,35,True,70.0,Student 041,IT,C,4,2025,Operating Systems
+STU018,CS403,40,28,True,70.0,Student 018,CSE,A,4,2025,Operating Systems
+STU084,HU401,40,28,True,70.0,Student 084,AIML,C,4,2025,Professional Communication
+STU075,HU401,40,28,True,70.0,Student 075,CSE,C,4,2025,Professional Communication
+STU180,CS401,40,28,True,70.0,Student 180,CSE,A,4,2025,Data Structures
+STU181,MA401,40,28,True,70.0,Student 181,IT,A,4,2025,Probability and Statistics
+STU047,HU401,40,28,True,70.0,Student 047,AIML,C,4,2025,Professional Communication
+STU039,HU401,40,28,True,70.0,Student 039,AIML,A,4,2025,Professional Communication
+STU186,MA401,40,28,True,70.0,Student 186,CSE,C,4,2025,Probability and Statistics
+STU188,CS402,40,28,True,70.0,Student 188,CSE,B,4,2025,Database Management Systems
+STU191,CS403,40,28,True,70.0,Student 191,IT,B,4,2025,Operating Systems
+STU184,CS402,40,28,True,70.0,Student 184,ECE,C,4,2025,Database Management Systems
+STU103,HU401,50,35,True,70.0,Student 103,IT,A,4,2025,Professional Communication
+STU157,CS402,40,28,True,70.0,Student 157,IT,A,4,2025,Database Management Systems
+STU003,HU401,40,28,True,70.0,Student 003,AIML,A,4,2025,Professional Communication
+STU147,CS403,40,28,True,70.0,Student 147,CSE,C,4,2025,Operating Systems
+STU199,CS402,40,28,True,70.0,Student 199,ECE,A,4,2025,Database Management Systems
+STU143,HU401,48,34,True,70.83,Student 143,CSE,A,4,2025,Professional Communication
+STU142,CS403,48,34,True,70.83,Student 142,AIML,A,4,2025,Operating Systems
+STU057,HU401,48,34,True,70.83,Student 057,ECE,A,4,2025,Professional Communication
+STU094,CS403,48,34,True,70.83,Student 094,ECE,A,4,2025,Operating Systems
+STU018,HU401,48,34,True,70.83,Student 018,CSE,A,4,2025,Professional Communication
+STU045,CS401,48,34,True,70.83,Student 045,IT,B,4,2025,Data Structures
+STU142,CS402,45,32,True,71.11,Student 142,AIML,A,4,2025,Database Management Systems
+STU108,CS401,45,32,True,71.11,Student 108,ECE,B,4,2025,Data Structures
+STU096,MA401,45,32,True,71.11,Student 096,CSE,B,4,2025,Probability and Statistics
+STU049,CS403,45,32,True,71.11,Student 049,ECE,B,4,2025,Operating Systems
+STU061,MA401,45,32,True,71.11,Student 061,ECE,C,4,2025,Probability and Statistics
+STU076,CS401,45,32,True,71.11,Student 076,IT,C,4,2025,Data Structures
+STU117,CS403,45,32,True,71.11,Student 117,IT,A,4,2025,Operating Systems
+STU077,HU401,45,32,True,71.11,Student 077,AIML,A,4,2025,Professional Communication
+STU200,CS401,45,32,True,71.11,Student 200,AIML,C,4,2025,Data Structures
+STU195,MA401,45,32,True,71.11,Student 195,CSE,B,4,2025,Probability and Statistics
+STU033,MA401,45,32,True,71.11,Student 033,IT,A,4,2025,Probability and Statistics
+STU028,CS403,45,32,True,71.11,Student 028,CSE,A,4,2025,Operating Systems
+STU017,CS403,45,32,True,71.11,Student 017,AIML,B,4,2025,Operating Systems
+STU195,CS403,42,30,True,71.43,Student 195,CSE,B,4,2025,Operating Systems
+STU090,CS402,42,30,True,71.43,Student 090,ECE,A,4,2025,Database Management Systems
+STU127,CS402,42,30,True,71.43,Student 127,AIML,A,4,2025,Database Management Systems
+STU179,CS403,42,30,True,71.43,Student 179,ECE,B,4,2025,Operating Systems
+STU079,CS401,42,30,True,71.43,Student 079,CSE,C,4,2025,Data Structures
+STU164,CS401,42,30,True,71.43,Student 164,IT,A,4,2025,Data Structures
+STU059,CS402,42,30,True,71.43,Student 059,AIML,C,4,2025,Database Management Systems
+STU014,CS403,42,30,True,71.43,Student 014,AIML,C,4,2025,Operating Systems
+STU196,HU401,42,30,True,71.43,Student 196,ECE,C,4,2025,Professional Communication
+STU153,CS401,42,30,True,71.43,Student 153,IT,A,4,2025,Data Structures
+STU195,CS401,42,30,True,71.43,Student 195,CSE,B,4,2025,Data Structures
+STU200,CS402,50,36,True,72.0,Student 200,AIML,C,4,2025,Database Management Systems
+STU138,CS401,50,36,True,72.0,Student 138,CSE,C,4,2025,Data Structures
+STU150,CS402,50,36,True,72.0,Student 150,CSE,B,4,2025,Database Management Systems
+STU020,CS402,50,36,True,72.0,Student 020,IT,B,4,2025,Database Management Systems
+STU031,CS401,36,26,True,72.22,Student 031,CSE,B,4,2025,Data Structures
+STU066,CS401,36,26,True,72.22,Student 066,CSE,C,4,2025,Data Structures
+STU153,CS402,36,26,True,72.22,Student 153,IT,A,4,2025,Database Management Systems
+STU068,HU401,36,26,True,72.22,Student 068,IT,C,4,2025,Professional Communication
+STU097,CS403,36,26,True,72.22,Student 097,CSE,C,4,2025,Operating Systems
+STU028,MA401,36,26,True,72.22,Student 028,CSE,A,4,2025,Probability and Statistics
+STU084,CS401,40,29,True,72.5,Student 084,AIML,C,4,2025,Data Structures
+STU064,HU401,40,29,True,72.5,Student 064,ECE,C,4,2025,Professional Communication
+STU078,HU401,40,29,True,72.5,Student 078,IT,A,4,2025,Professional Communication
+STU174,CS403,40,29,True,72.5,Student 174,AIML,C,4,2025,Operating Systems
+STU134,CS402,40,29,True,72.5,Student 134,IT,B,4,2025,Database Management Systems
+STU114,CS401,40,29,True,72.5,Student 114,CSE,C,4,2025,Data Structures
+STU136,CS403,40,29,True,72.5,Student 136,AIML,B,4,2025,Operating Systems
+STU119,HU401,40,29,True,72.5,Student 119,AIML,C,4,2025,Professional Communication
+STU140,CS403,40,29,True,72.5,Student 140,CSE,C,4,2025,Operating Systems
+STU199,CS403,40,29,True,72.5,Student 199,ECE,A,4,2025,Operating Systems
+STU022,CS402,40,29,True,72.5,Student 022,ECE,C,4,2025,Database Management Systems
+STU091,CS402,40,29,True,72.5,Student 091,AIML,C,4,2025,Database Management Systems
+STU189,HU401,40,29,True,72.5,Student 189,AIML,B,4,2025,Professional Communication
+STU176,MA401,48,35,True,72.92,Student 176,IT,C,4,2025,Probability and Statistics
+STU052,CS403,48,35,True,72.92,Student 052,AIML,C,4,2025,Operating Systems
+STU021,MA401,48,35,True,72.92,Student 021,IT,A,4,2025,Probability and Statistics
+STU092,MA401,48,35,True,72.92,Student 092,IT,B,4,2025,Probability and Statistics
+STU073,CS403,48,35,True,72.92,Student 073,IT,C,4,2025,Operating Systems
+STU128,CS402,48,35,True,72.92,Student 128,ECE,B,4,2025,Database Management Systems
+STU085,CS403,45,33,True,73.33,Student 085,CSE,A,4,2025,Operating Systems
+STU095,CS403,45,33,True,73.33,Student 095,AIML,A,4,2025,Operating Systems
+STU068,CS402,45,33,True,73.33,Student 068,IT,C,4,2025,Database Management Systems
+STU191,HU401,45,33,True,73.33,Student 191,IT,B,4,2025,Professional Communication
+STU153,MA401,45,33,True,73.33,Student 153,IT,A,4,2025,Probability and Statistics
+STU150,CS403,45,33,True,73.33,Student 150,CSE,B,4,2025,Operating Systems
+STU012,MA401,45,33,True,73.33,Student 012,ECE,C,4,2025,Probability and Statistics
+STU043,CS401,45,33,True,73.33,Student 043,IT,A,4,2025,Data Structures
+STU101,MA401,45,33,True,73.33,Student 101,CSE,A,4,2025,Probability and Statistics
+STU040,CS403,45,33,True,73.33,Student 040,ECE,B,4,2025,Operating Systems
+STU030,CS402,42,31,True,73.81,Student 030,CSE,A,4,2025,Database Management Systems
+STU140,HU401,42,31,True,73.81,Student 140,CSE,C,4,2025,Professional Communication
+STU196,CS401,42,31,True,73.81,Student 196,ECE,C,4,2025,Data Structures
+STU112,CS401,42,31,True,73.81,Student 112,ECE,B,4,2025,Data Structures
+STU107,CS401,42,31,True,73.81,Student 107,ECE,A,4,2025,Data Structures
+STU105,CS401,42,31,True,73.81,Student 105,ECE,A,4,2025,Data Structures
+STU060,CS402,42,31,True,73.81,Student 060,AIML,C,4,2025,Database Management Systems
+STU174,CS401,42,31,True,73.81,Student 174,AIML,C,4,2025,Data Structures
+STU083,HU401,50,37,True,74.0,Student 083,AIML,A,4,2025,Professional Communication
+STU083,CS401,50,37,True,74.0,Student 083,AIML,A,4,2025,Data Structures
+STU098,HU401,50,37,True,74.0,Student 098,AIML,C,4,2025,Professional Communication
+STU183,MA401,50,37,True,74.0,Student 183,ECE,C,4,2025,Probability and Statistics
+STU033,CS403,50,37,True,74.0,Student 033,IT,A,4,2025,Operating Systems
+STU042,CS402,50,37,True,74.0,Student 042,AIML,C,4,2025,Database Management Systems

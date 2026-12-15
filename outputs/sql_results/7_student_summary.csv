@@ -1,0 +1,201 @@
+student_id,student_name,department,section,semester,average_marks_pct,average_attendance_pct,subjects_passed,subjects_registered,attendance_status
+STU133,Student 133,IT,B,4,98.0,79.07,5,5,Eligible
+STU125,Student 125,CSE,A,4,95.6,82.39,5,5,Eligible
+STU139,Student 139,IT,A,4,95.6,74.96,5,5,Low Attendance
+STU066,Student 066,CSE,C,4,94.4,79.09,5,5,Eligible
+STU167,Student 167,CSE,C,4,93.4,79.05,5,5,Eligible
+STU123,Student 123,AIML,A,4,92.8,84.96,5,5,Eligible
+STU194,Student 194,AIML,C,4,92.6,92.58,5,5,Eligible
+STU039,Student 039,AIML,A,4,91.2,81.0,5,5,Eligible
+STU135,Student 135,ECE,A,4,89.4,92.03,5,5,Eligible
+STU169,Student 169,CSE,A,4,89.4,86.88,5,5,Eligible
+STU095,Student 095,AIML,A,4,88.2,76.58,5,5,Eligible
+STU173,Student 173,IT,C,4,88.0,88.36,5,5,Eligible
+STU177,Student 177,ECE,B,4,88.0,79.04,5,5,Eligible
+STU089,Student 089,AIML,B,4,87.2,83.78,5,5,Eligible
+STU148,Student 148,AIML,C,4,87.2,76.65,5,5,Eligible
+STU155,Student 155,AIML,C,4,87.2,79.83,5,5,Eligible
+STU031,Student 031,CSE,B,4,86.2,82.46,5,5,Eligible
+STU115,Student 115,CSE,A,4,86.2,81.68,5,5,Eligible
+STU084,Student 084,AIML,C,4,86.0,73.0,5,5,Low Attendance
+STU144,Student 144,CSE,C,4,85.8,78.75,5,5,Eligible
+STU192,Student 192,CSE,B,4,85.4,80.97,5,5,Eligible
+STU085,Student 085,CSE,A,4,85.2,79.33,5,5,Eligible
+STU199,Student 199,ECE,A,4,85.2,79.19,5,5,Eligible
+STU049,Student 049,ECE,B,4,84.8,85.72,5,5,Eligible
+STU070,Student 070,IT,B,4,84.0,77.66,5,5,Eligible
+STU012,Student 012,ECE,C,4,83.8,78.35,5,5,Eligible
+STU069,Student 069,IT,A,4,83.8,86.89,5,5,Eligible
+STU068,Student 068,IT,C,4,83.6,84.73,5,5,Eligible
+STU060,Student 060,AIML,C,4,83.4,81.23,5,5,Eligible
+STU058,Student 058,CSE,A,4,82.8,79.57,5,5,Eligible
+STU055,Student 055,ECE,B,4,82.2,81.25,5,5,Eligible
+STU121,Student 121,ECE,A,4,81.8,89.91,5,5,Eligible
+STU126,Student 126,CSE,A,4,81.0,81.49,5,5,Eligible
+STU006,Student 006,ECE,A,4,80.8,66.24,5,5,Low Attendance
+STU166,Student 166,IT,C,4,80.2,86.22,5,5,Eligible
+STU061,Student 061,ECE,C,4,79.0,88.86,5,5,Eligible
+STU136,Student 136,AIML,B,4,79.0,73.61,5,5,Low Attendance
+STU184,Student 184,ECE,C,4,78.8,68.93,5,5,Low Attendance
+STU112,Student 112,ECE,B,4,78.2,86.13,5,5,Eligible
+STU149,Student 149,CSE,C,4,78.2,74.86,5,5,Low Attendance
+STU175,Student 175,IT,A,4,78.2,76.88,5,5,Eligible
+STU102,Student 102,CSE,A,4,77.8,74.42,5,5,Low Attendance
+STU019,Student 019,ECE,A,4,77.6,85.71,5,5,Eligible
+STU138,Student 138,CSE,C,4,77.6,81.69,5,5,Eligible
+STU161,Student 161,IT,A,4,77.4,80.78,5,5,Eligible
+STU067,Student 067,CSE,C,4,77.2,91.96,5,5,Eligible
+STU180,Student 180,CSE,A,4,77.2,87.0,5,5,Eligible
+STU106,Student 106,AIML,C,4,77.0,68.34,5,5,Low Attendance
+STU190,Student 190,AIML,A,4,76.2,79.31,5,5,Eligible
+STU056,Student 056,AIML,A,4,76.0,82.63,5,5,Eligible
+STU128,Student 128,ECE,B,4,76.0,73.42,5,5,Low Attendance
+STU134,Student 134,IT,B,4,76.0,75.67,5,5,Eligible
+STU045,Student 045,IT,B,4,75.8,85.76,5,5,Eligible
+STU029,Student 029,AIML,B,4,75.4,84.84,5,5,Eligible
+STU098,Student 098,AIML,C,4,75.4,73.92,5,5,Low Attendance
+STU132,Student 132,CSE,B,4,75.4,73.61,5,5,Low Attendance
+STU010,Student 010,AIML,C,4,75.2,75.9,5,5,Eligible
+STU074,Student 074,AIML,C,4,75.2,80.32,5,5,Eligible
+STU104,Student 104,AIML,B,4,75.0,93.45,5,5,Eligible
+STU181,Student 181,IT,A,4,75.0,76.45,5,5,Eligible
+STU007,Student 007,CSE,A,4,74.8,62.58,5,5,Low Attendance
+STU103,Student 103,IT,A,4,74.6,81.44,5,5,Eligible
+STU111,Student 111,ECE,B,4,74.4,92.52,5,5,Eligible
+STU099,Student 099,AIML,A,4,74.0,82.88,5,5,Eligible
+STU081,Student 081,CSE,A,4,73.6,93.41,5,5,Eligible
+STU022,Student 022,ECE,C,4,73.0,85.45,5,5,Eligible
+STU176,Student 176,IT,C,4,73.0,74.64,5,5,Low Attendance
+STU150,Student 150,CSE,B,4,72.8,73.43,5,5,Low Attendance
+STU094,Student 094,ECE,A,4,72.6,64.05,5,5,Low Attendance
+STU185,Student 185,CSE,A,4,72.6,88.86,5,5,Eligible
+STU151,Student 151,IT,B,4,72.4,84.17,4,5,Eligible
+STU016,Student 016,IT,A,4,72.2,93.58,5,5,Eligible
+STU122,Student 122,IT,B,4,72.0,92.56,5,5,Eligible
+STU097,Student 097,CSE,C,4,71.8,88.47,5,5,Eligible
+STU033,Student 033,IT,A,4,71.4,76.45,5,5,Eligible
+STU054,Student 054,ECE,C,4,71.4,89.21,5,5,Eligible
+STU062,Student 062,CSE,B,4,71.4,85.33,5,5,Eligible
+STU087,Student 087,AIML,A,4,71.4,71.66,5,5,Low Attendance
+STU137,Student 137,AIML,A,4,71.4,85.63,5,5,Eligible
+STU153,Student 153,IT,A,4,71.2,80.56,5,5,Eligible
+STU051,Student 051,IT,A,4,70.6,85.09,5,5,Eligible
+STU064,Student 064,ECE,C,4,70.6,73.9,5,5,Low Attendance
+STU086,Student 086,ECE,A,4,70.6,74.25,5,5,Low Attendance
+STU131,Student 131,AIML,B,4,70.2,87.04,5,5,Eligible
+STU143,Student 143,CSE,A,4,70.2,84.17,5,5,Eligible
+STU042,Student 042,AIML,C,4,70.0,85.82,5,5,Eligible
+STU196,Student 196,ECE,C,4,69.6,78.86,5,5,Eligible
+STU105,Student 105,ECE,A,4,69.2,86.07,5,5,Eligible
+STU026,Student 026,IT,C,4,69.0,83.67,5,5,Eligible
+STU037,Student 037,CSE,C,4,69.0,87.68,4,5,Eligible
+STU114,Student 114,CSE,C,4,69.0,80.34,5,5,Eligible
+STU178,Student 178,CSE,A,4,69.0,83.8,5,5,Eligible
+STU040,Student 040,ECE,B,4,68.4,88.53,5,5,Eligible
+STU145,Student 145,CSE,C,4,68.4,93.6,4,5,Eligible
+STU014,Student 014,AIML,C,4,68.0,81.71,5,5,Eligible
+STU109,Student 109,AIML,A,4,67.8,76.13,4,5,Eligible
+STU080,Student 080,IT,B,4,67.6,82.06,5,5,Eligible
+STU124,Student 124,ECE,C,4,67.6,89.23,5,5,Eligible
+STU078,Student 078,IT,A,4,67.4,89.68,5,5,Eligible
+STU083,Student 083,AIML,A,4,67.4,81.6,5,5,Eligible
+STU065,Student 065,IT,C,4,67.2,83.38,5,5,Eligible
+STU107,Student 107,ECE,A,4,67.2,89.15,5,5,Eligible
+STU117,Student 117,IT,A,4,67.2,62.17,5,5,Low Attendance
+STU100,Student 100,CSE,C,4,67.0,70.92,5,5,Low Attendance
+STU130,Student 130,ECE,A,4,67.0,76.33,5,5,Eligible
+STU071,Student 071,AIML,B,4,66.8,81.71,5,5,Eligible
+STU073,Student 073,IT,C,4,66.8,75.6,5,5,Eligible
+STU116,Student 116,ECE,C,4,66.8,87.58,5,5,Eligible
+STU091,Student 091,AIML,C,4,66.6,71.89,5,5,Low Attendance
+STU101,Student 101,CSE,A,4,66.4,85.04,5,5,Eligible
+STU182,Student 182,IT,A,4,66.4,83.98,5,5,Eligible
+STU005,Student 005,CSE,C,4,66.0,59.51,5,5,Low Attendance
+STU160,Student 160,AIML,C,4,66.0,82.99,5,5,Eligible
+STU088,Student 088,ECE,C,4,65.8,78.55,5,5,Eligible
+STU120,Student 120,ECE,A,4,65.6,81.27,4,5,Eligible
+STU154,Student 154,IT,B,4,65.6,82.86,5,5,Eligible
+STU004,Student 004,CSE,C,4,65.4,66.11,5,5,Low Attendance
+STU024,Student 024,CSE,C,4,65.2,84.11,5,5,Eligible
+STU046,Student 046,IT,A,4,65.2,88.13,4,5,Eligible
+STU164,Student 164,IT,A,4,65.2,73.94,5,5,Low Attendance
+STU028,Student 028,CSE,A,4,65.0,71.78,5,5,Low Attendance
+STU082,Student 082,IT,B,4,65.0,78.49,5,5,Eligible
+STU015,Student 015,ECE,B,4,64.8,65.83,5,5,Low Attendance
+STU172,Student 172,AIML,B,4,64.6,77.69,5,5,Eligible
+STU053,Student 053,IT,C,4,64.2,83.5,5,5,Eligible
+STU093,Student 093,IT,B,4,64.2,77.23,5,5,Eligible
+STU096,Student 096,CSE,B,4,64.2,72.34,5,5,Low Attendance
+STU127,Student 127,AIML,A,4,64.2,81.74,5,5,Eligible
+STU023,Student 023,CSE,B,4,63.8,89.25,5,5,Eligible
+STU030,Student 030,CSE,A,4,63.6,87.74,5,5,Eligible
+STU129,Student 129,ECE,A,4,63.6,77.02,5,5,Eligible
+STU034,Student 034,IT,B,4,63.4,82.65,4,5,Eligible
+STU200,Student 200,AIML,C,4,63.0,79.84,5,5,Eligible
+STU009,Student 009,CSE,C,4,62.6,88.64,5,5,Eligible
+STU050,Student 050,ECE,A,4,62.6,76.43,5,5,Eligible
+STU157,Student 157,IT,A,4,62.2,86.87,4,5,Eligible
+STU048,Student 048,IT,A,4,61.6,86.84,5,5,Eligible
+STU165,Student 165,ECE,C,4,61.0,72.54,5,5,Low Attendance
+STU152,Student 152,AIML,C,4,60.8,84.71,5,5,Eligible
+STU008,Student 008,AIML,A,4,60.6,67.95,5,5,Low Attendance
+STU072,Student 072,CSE,C,4,60.4,90.37,5,5,Eligible
+STU044,Student 044,AIML,A,4,60.0,78.06,5,5,Eligible
+STU191,Student 191,IT,B,4,59.8,82.17,5,5,Eligible
+STU025,Student 025,IT,C,4,59.6,71.35,5,5,Low Attendance
+STU002,Student 002,IT,A,4,59.4,71.09,5,5,Low Attendance
+STU003,Student 003,AIML,A,4,59.4,61.51,5,5,Low Attendance
+STU011,Student 011,ECE,A,4,59.4,80.64,5,5,Eligible
+STU147,Student 147,CSE,C,4,59.4,81.58,5,5,Eligible
+STU193,Student 193,AIML,C,4,59.4,85.88,5,5,Eligible
+STU158,Student 158,CSE,B,4,59.2,69.45,5,5,Low Attendance
+STU186,Student 186,CSE,C,4,59.2,80.83,5,5,Eligible
+STU163,Student 163,AIML,B,4,58.6,79.17,5,5,Eligible
+STU141,Student 141,ECE,C,4,58.0,80.83,5,5,Eligible
+STU162,Student 162,IT,A,4,58.0,84.56,4,5,Eligible
+STU174,Student 174,AIML,C,4,58.0,86.09,5,5,Eligible
+STU187,Student 187,AIML,C,4,57.4,71.82,5,5,Low Attendance
+STU075,Student 075,CSE,C,4,57.2,77.5,5,5,Eligible
+STU146,Student 146,AIML,B,4,57.2,89.12,5,5,Eligible
+STU038,Student 038,AIML,C,4,56.6,82.54,4,5,Eligible
+STU119,Student 119,AIML,C,4,56.6,83.28,5,5,Eligible
+STU001,Student 001,CSE,A,4,56.4,69.51,4,5,Low Attendance
+STU197,Student 197,AIML,A,4,56.4,79.79,4,5,Eligible
+STU110,Student 110,CSE,C,4,56.0,62.71,4,5,Low Attendance
+STU118,Student 118,AIML,A,4,56.0,82.94,5,5,Eligible
+STU021,Student 021,IT,A,4,55.8,73.77,4,5,Low Attendance
+STU027,Student 027,AIML,C,4,54.6,77.38,4,5,Eligible
+STU188,Student 188,CSE,B,4,54.6,66.44,4,5,Low Attendance
+STU170,Student 170,IT,A,4,53.6,85.18,5,5,Eligible
+STU195,Student 195,CSE,B,4,53.2,71.76,4,5,Low Attendance
+STU017,Student 017,AIML,B,4,53.0,77.76,4,5,Eligible
+STU043,Student 043,IT,A,4,53.0,80.02,5,5,Eligible
+STU142,Student 142,AIML,A,4,53.0,78.63,4,5,Eligible
+STU189,Student 189,AIML,B,4,52.2,77.36,4,5,Eligible
+STU032,Student 032,IT,B,4,51.4,78.9,4,5,Eligible
+STU168,Student 168,IT,C,4,50.8,72.94,4,5,Low Attendance
+STU052,Student 052,AIML,C,4,50.4,83.08,4,5,Eligible
+STU140,Student 140,CSE,C,4,50.0,80.54,4,5,Eligible
+STU013,Student 013,IT,A,4,49.6,90.88,5,5,Eligible
+STU171,Student 171,CSE,C,4,48.2,90.5,5,5,Eligible
+STU059,Student 059,AIML,C,4,47.2,72.19,4,5,Low Attendance
+STU156,Student 156,IT,B,4,47.2,76.52,3,5,Eligible
+STU076,Student 076,IT,C,4,46.8,78.97,4,5,Eligible
+STU090,Student 090,ECE,A,4,46.4,86.06,3,5,Eligible
+STU108,Student 108,ECE,B,4,46.2,84.64,3,5,Eligible
+STU198,Student 198,AIML,A,4,46.0,85.74,3,5,Eligible
+STU018,Student 018,CSE,A,4,45.4,85.0,3,5,Eligible
+STU041,Student 041,IT,C,4,44.2,88.17,4,5,Eligible
+STU079,Student 079,CSE,C,4,43.8,87.68,4,5,Eligible
+STU035,Student 035,AIML,C,4,43.4,80.2,4,5,Eligible
+STU092,Student 092,IT,B,4,43.2,68.94,3,5,Low Attendance
+STU159,Student 159,CSE,A,4,42.0,90.46,2,5,Eligible
+STU077,Student 077,AIML,A,4,39.4,76.09,2,5,Eligible
+STU179,Student 179,ECE,B,4,39.0,81.51,2,5,Eligible
+STU020,Student 020,IT,B,4,38.8,82.18,3,5,Eligible
+STU113,Student 113,ECE,C,4,38.6,68.14,2,5,Low Attendance
+STU183,Student 183,ECE,C,4,37.4,74.77,3,5,Low Attendance
+STU036,Student 036,IT,C,4,36.0,87.89,2,5,Eligible
+STU063,Student 063,ECE,C,4,33.4,79.71,2,5,Eligible
+STU057,Student 057,ECE,A,4,30.4,71.69,0,5,Low Attendance
+STU047,Student 047,AIML,C,4,27.2,85.31,1,5,Eligible

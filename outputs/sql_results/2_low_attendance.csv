@@ -1,0 +1,323 @@
+student_id,student_name,department,subject_name,classes_attended,classes_held,attendance_pct
+STU110,Student 110,CSE,Probability and Statistics,14,40,35.0
+STU093,Student 093,IT,Database Management Systems,14,36,38.89
+STU158,Student 158,CSE,Operating Systems,16,40,40.0
+STU059,Student 059,AIML,Probability and Statistics,21,50,42.0
+STU184,Student 184,ECE,Operating Systems,21,50,42.0
+STU098,Student 098,AIML,Probability and Statistics,17,40,42.5
+STU015,Student 015,ECE,Database Management Systems,21,48,43.75
+STU197,Student 197,AIML,Operating Systems,21,48,43.75
+STU064,Student 064,ECE,Data Structures,20,45,44.44
+STU029,Student 029,AIML,Database Management Systems,23,50,46.0
+STU117,Student 117,IT,Data Structures,21,45,46.67
+STU021,Student 021,IT,Data Structures,19,40,47.5
+STU113,Student 113,ECE,Data Structures,19,40,47.5
+STU188,Student 188,CSE,Probability and Statistics,19,40,47.5
+STU141,Student 141,ECE,Operating Systems,23,48,47.92
+STU017,Student 017,AIML,Professional Communication,21,42,50.0
+STU050,Student 050,ECE,Probability and Statistics,25,50,50.0
+STU114,Student 114,CSE,Operating Systems,24,48,50.0
+STU007,Student 007,CSE,Professional Communication,23,45,51.11
+STU088,Student 088,ECE,Professional Communication,23,45,51.11
+STU113,Student 113,ECE,Professional Communication,25,48,52.08
+STU100,Student 100,CSE,Professional Communication,21,40,52.5
+STU128,Student 128,ECE,Professional Communication,21,40,52.5
+STU130,Student 130,ECE,Probability and Statistics,21,40,52.5
+STU168,Student 168,IT,Database Management Systems,21,40,52.5
+STU178,Student 178,CSE,Data Structures,21,40,52.5
+STU003,Student 003,AIML,Operating Systems,19,36,52.78
+STU004,Student 004,CSE,Database Management Systems,19,36,52.78
+STU005,Student 005,CSE,Data Structures,19,36,52.78
+STU007,Student 007,CSE,Operating Systems,19,36,52.78
+STU025,Student 025,IT,Database Management Systems,19,36,52.78
+STU139,Student 139,IT,Operating Systems,19,36,52.78
+STU158,Student 158,CSE,Professional Communication,19,36,52.78
+STU004,Student 004,CSE,Data Structures,24,45,53.33
+STU005,Student 005,CSE,Database Management Systems,24,45,53.33
+STU096,Student 096,CSE,Database Management Systems,24,45,53.33
+STU110,Student 110,CSE,Professional Communication,24,45,53.33
+STU136,Student 136,AIML,Database Management Systems,24,45,53.33
+STU001,Student 001,CSE,Database Management Systems,27,50,54.0
+STU002,Student 002,IT,Data Structures,27,50,54.0
+STU007,Student 007,CSE,Database Management Systems,27,50,54.0
+STU091,Student 091,AIML,Operating Systems,27,50,54.0
+STU002,Student 002,IT,Operating Systems,26,48,54.17
+STU004,Student 004,CSE,Operating Systems,26,48,54.17
+STU117,Student 117,IT,Probability and Statistics,26,48,54.17
+STU186,Student 186,CSE,Professional Communication,26,48,54.17
+STU001,Student 001,CSE,Data Structures,23,42,54.76
+STU001,Student 001,CSE,Operating Systems,23,42,54.76
+STU002,Student 002,IT,Database Management Systems,23,42,54.76
+STU003,Student 003,AIML,Data Structures,23,42,54.76
+STU005,Student 005,CSE,Operating Systems,23,42,54.76
+STU006,Student 006,ECE,Data Structures,23,42,54.76
+STU006,Student 006,ECE,Database Management Systems,23,42,54.76
+STU008,Student 008,AIML,Data Structures,23,42,54.76
+STU106,Student 106,AIML,Professional Communication,23,42,54.76
+STU127,Student 127,AIML,Data Structures,23,42,54.76
+STU183,Student 183,ECE,Database Management Systems,23,42,54.76
+STU003,Student 003,AIML,Database Management Systems,22,40,55.0
+STU006,Student 006,ECE,Operating Systems,22,40,55.0
+STU007,Student 007,CSE,Data Structures,22,40,55.0
+STU008,Student 008,AIML,Database Management Systems,22,40,55.0
+STU008,Student 008,AIML,Operating Systems,22,40,55.0
+STU065,Student 065,IT,Database Management Systems,22,40,55.0
+STU094,Student 094,ECE,Data Structures,22,40,55.0
+STU027,Student 027,AIML,Database Management Systems,20,36,55.56
+STU032,Student 032,IT,Operating Systems,25,45,55.56
+STU044,Student 044,AIML,Data Structures,20,36,55.56
+STU066,Student 066,CSE,Professional Communication,20,36,55.56
+STU117,Student 117,IT,Database Management Systems,25,45,55.56
+STU175,Student 175,IT,Database Management Systems,20,36,55.56
+STU187,Student 187,AIML,Database Management Systems,20,36,55.56
+STU102,Student 102,CSE,Database Management Systems,27,48,56.25
+STU156,Student 156,IT,Database Management Systems,27,48,56.25
+STU033,Student 033,IT,Data Structures,24,42,57.14
+STU074,Student 074,AIML,Data Structures,24,42,57.14
+STU077,Student 077,AIML,Operating Systems,24,42,57.14
+STU091,Student 091,AIML,Probability and Statistics,24,42,57.14
+STU164,Student 164,IT,Operating Systems,24,42,57.14
+STU177,Student 177,ECE,Professional Communication,24,42,57.14
+STU092,Student 092,IT,Operating Systems,23,40,57.5
+STU118,Student 118,AIML,Operating Systems,23,40,57.5
+STU181,Student 181,IT,Database Management Systems,23,40,57.5
+STU025,Student 025,IT,Professional Communication,26,45,57.78
+STU080,Student 080,IT,Professional Communication,26,45,57.78
+STU149,Student 149,CSE,Data Structures,26,45,57.78
+STU063,Student 063,ECE,Probability and Statistics,29,50,58.0
+STU087,Student 087,AIML,Database Management Systems,29,50,58.0
+STU134,Student 134,IT,Data Structures,29,50,58.0
+STU092,Student 092,IT,Data Structures,28,48,58.33
+STU109,Student 109,AIML,Database Management Systems,21,36,58.33
+STU133,Student 133,IT,Probability and Statistics,21,36,58.33
+STU165,Student 165,ECE,Data Structures,28,48,58.33
+STU167,Student 167,CSE,Operating Systems,21,36,58.33
+STU035,Student 035,AIML,Professional Communication,25,42,59.52
+STU165,Student 165,ECE,Operating Systems,25,42,59.52
+STU015,Student 015,ECE,Probability and Statistics,24,40,60.0
+STU080,Student 080,IT,Data Structures,27,45,60.0
+STU012,Student 012,ECE,Professional Communication,29,48,60.42
+STU100,Student 100,CSE,Database Management Systems,29,48,60.42
+STU109,Student 109,AIML,Data Structures,29,48,60.42
+STU189,Student 189,AIML,Operating Systems,29,48,60.42
+STU005,Student 005,CSE,Probability and Statistics,22,36,61.11
+STU058,Student 058,CSE,Database Management Systems,22,36,61.11
+STU070,Student 070,IT,Probability and Statistics,22,36,61.11
+STU126,Student 126,CSE,Professional Communication,22,36,61.11
+STU138,Student 138,CSE,Professional Communication,22,36,61.11
+STU099,Student 099,AIML,Operating Systems,26,42,61.9
+STU168,Student 168,IT,Data Structures,26,42,61.9
+STU188,Student 188,CSE,Professional Communication,26,42,61.9
+STU010,Student 010,AIML,Data Structures,31,50,62.0
+STU038,Student 038,AIML,Professional Communication,28,45,62.22
+STU139,Student 139,IT,Data Structures,28,45,62.22
+STU176,Student 176,IT,Database Management Systems,28,45,62.22
+STU189,Student 189,AIML,Probability and Statistics,28,45,62.22
+STU019,Student 019,ECE,Probability and Statistics,30,48,62.5
+STU071,Student 071,AIML,Professional Communication,30,48,62.5
+STU082,Student 082,IT,Probability and Statistics,25,40,62.5
+STU085,Student 085,CSE,Data Structures,30,48,62.5
+STU094,Student 094,ECE,Database Management Systems,30,48,62.5
+STU094,Student 094,ECE,Probability and Statistics,25,40,62.5
+STU132,Student 132,CSE,Probability and Statistics,30,48,62.5
+STU144,Student 144,CSE,Professional Communication,30,48,62.5
+STU176,Student 176,IT,Operating Systems,30,48,62.5
+STU036,Student 036,IT,Operating Systems,23,36,63.89
+STU119,Student 119,AIML,Probability and Statistics,23,36,63.89
+STU198,Student 198,AIML,Database Management Systems,23,36,63.89
+STU070,Student 070,IT,Operating Systems,32,50,64.0
+STU092,Student 092,IT,Database Management Systems,27,42,64.29
+STU187,Student 187,AIML,Data Structures,27,42,64.29
+STU195,Student 195,CSE,Database Management Systems,27,42,64.29
+STU023,Student 023,CSE,Probability and Statistics,29,45,64.44
+STU024,Student 024,CSE,Database Management Systems,29,45,64.44
+STU059,Student 059,AIML,Professional Communication,29,45,64.44
+STU086,Student 086,ECE,Professional Communication,29,45,64.44
+STU093,Student 093,IT,Professional Communication,29,45,64.44
+STU148,Student 148,AIML,Database Management Systems,29,45,64.44
+STU172,Student 172,AIML,Database Management Systems,29,45,64.44
+STU073,Student 073,IT,Database Management Systems,31,48,64.58
+STU057,Student 057,ECE,Data Structures,26,40,65.0
+STU060,Student 060,AIML,Operating Systems,26,40,65.0
+STU132,Student 132,CSE,Data Structures,26,40,65.0
+STU152,Student 152,AIML,Data Structures,26,40,65.0
+STU183,Student 183,ECE,Operating Systems,26,40,65.0
+STU190,Student 190,AIML,Operating Systems,26,40,65.0
+STU014,Student 014,AIML,Professional Communication,33,50,66.0
+STU043,Student 043,IT,Professional Communication,33,50,66.0
+STU137,Student 137,AIML,Data Structures,33,50,66.0
+STU184,Student 184,ECE,Data Structures,33,50,66.0
+STU192,Student 192,CSE,Database Management Systems,33,50,66.0
+STU015,Student 015,ECE,Professional Communication,28,42,66.67
+STU028,Student 028,CSE,Data Structures,30,45,66.67
+STU037,Student 037,CSE,Data Structures,30,45,66.67
+STU039,Student 039,AIML,Database Management Systems,30,45,66.67
+STU050,Student 050,ECE,Data Structures,32,48,66.67
+STU057,Student 057,ECE,Database Management Systems,32,48,66.67
+STU073,Student 073,IT,Data Structures,30,45,66.67
+STU086,Student 086,ECE,Data Structures,24,36,66.67
+STU087,Student 087,AIML,Data Structures,28,42,66.67
+STU095,Student 095,AIML,Database Management Systems,30,45,66.67
+STU106,Student 106,AIML,Database Management Systems,24,36,66.67
+STU109,Student 109,AIML,Operating Systems,32,48,66.67
+STU110,Student 110,CSE,Operating Systems,24,36,66.67
+STU125,Student 125,CSE,Operating Systems,32,48,66.67
+STU128,Student 128,ECE,Operating Systems,32,48,66.67
+STU129,Student 129,ECE,Database Management Systems,32,48,66.67
+STU136,Student 136,AIML,Data Structures,28,42,66.67
+STU143,Student 143,CSE,Operating Systems,28,42,66.67
+STU154,Student 154,IT,Database Management Systems,24,36,66.67
+STU155,Student 155,AIML,Professional Communication,28,42,66.67
+STU156,Student 156,IT,Professional Communication,30,45,66.67
+STU163,Student 163,AIML,Professional Communication,32,48,66.67
+STU170,Student 170,IT,Database Management Systems,32,48,66.67
+STU179,Student 179,ECE,Database Management Systems,30,45,66.67
+STU190,Student 190,AIML,Data Structures,24,36,66.67
+STU199,Student 199,ECE,Probability and Statistics,24,36,66.67
+STU010,Student 010,AIML,Operating Systems,27,40,67.5
+STU026,Student 026,IT,Professional Communication,27,40,67.5
+STU035,Student 035,AIML,Probability and Statistics,27,40,67.5
+STU058,Student 058,CSE,Professional Communication,27,40,67.5
+STU075,Student 075,CSE,Data Structures,27,40,67.5
+STU082,Student 082,IT,Data Structures,27,40,67.5
+STU084,Student 084,AIML,Database Management Systems,27,40,67.5
+STU086,Student 086,ECE,Database Management Systems,27,40,67.5
+STU106,Student 106,AIML,Probability and Statistics,27,40,67.5
+STU126,Student 126,CSE,Probability and Statistics,27,40,67.5
+STU148,Student 148,AIML,Data Structures,27,40,67.5
+STU160,Student 160,AIML,Operating Systems,27,40,67.5
+STU185,Student 185,CSE,Probability and Statistics,27,40,67.5
+STU120,Student 120,ECE,Probability and Statistics,34,50,68.0
+STU156,Student 156,IT,Operating Systems,34,50,68.0
+STU055,Student 055,ECE,Probability and Statistics,33,48,68.75
+STU076,Student 076,IT,Operating Systems,33,48,68.75
+STU172,Student 172,AIML,Probability and Statistics,33,48,68.75
+STU011,Student 011,ECE,Data Structures,31,45,68.89
+STU028,Student 028,CSE,Database Management Systems,31,45,68.89
+STU044,Student 044,AIML,Operating Systems,31,45,68.89
+STU069,Student 069,IT,Professional Communication,31,45,68.89
+STU103,Student 103,IT,Database Management Systems,31,45,68.89
+STU113,Student 113,ECE,Database Management Systems,31,45,68.89
+STU115,Student 115,CSE,Data Structures,31,45,68.89
+STU125,Student 125,CSE,Database Management Systems,31,45,68.89
+STU140,Student 140,CSE,Database Management Systems,31,45,68.89
+STU147,Student 147,CSE,Probability and Statistics,31,45,68.89
+STU193,Student 193,AIML,Data Structures,31,45,68.89
+STU075,Student 075,CSE,Probability and Statistics,29,42,69.05
+STU079,Student 079,CSE,Probability and Statistics,29,42,69.05
+STU096,Student 096,CSE,Professional Communication,29,42,69.05
+STU102,Student 102,CSE,Data Structures,29,42,69.05
+STU105,Student 105,ECE,Probability and Statistics,29,42,69.05
+STU133,Student 133,IT,Data Structures,29,42,69.05
+STU144,Student 144,CSE,Operating Systems,29,42,69.05
+STU150,Student 150,CSE,Professional Communication,29,42,69.05
+STU158,Student 158,CSE,Data Structures,29,42,69.05
+STU175,Student 175,IT,Probability and Statistics,29,42,69.05
+STU021,Student 021,IT,Operating Systems,25,36,69.44
+STU055,Student 055,ECE,Database Management Systems,25,36,69.44
+STU094,Student 094,ECE,Professional Communication,25,36,69.44
+STU150,Student 150,CSE,Data Structures,25,36,69.44
+STU151,Student 151,IT,Database Management Systems,25,36,69.44
+STU003,Student 003,AIML,Professional Communication,28,40,70.0
+STU018,Student 018,CSE,Operating Systems,28,40,70.0
+STU025,Student 025,IT,Operating Systems,28,40,70.0
+STU034,Student 034,IT,Professional Communication,28,40,70.0
+STU039,Student 039,AIML,Professional Communication,28,40,70.0
+STU041,Student 041,IT,Operating Systems,35,50,70.0
+STU045,Student 045,IT,Probability and Statistics,28,40,70.0
+STU047,Student 047,AIML,Professional Communication,28,40,70.0
+STU075,Student 075,CSE,Professional Communication,28,40,70.0
+STU084,Student 084,AIML,Professional Communication,28,40,70.0
+STU103,Student 103,IT,Professional Communication,35,50,70.0
+STU147,Student 147,CSE,Operating Systems,28,40,70.0
+STU157,Student 157,IT,Database Management Systems,28,40,70.0
+STU180,Student 180,CSE,Data Structures,28,40,70.0
+STU181,Student 181,IT,Probability and Statistics,28,40,70.0
+STU184,Student 184,ECE,Database Management Systems,28,40,70.0
+STU186,Student 186,CSE,Probability and Statistics,28,40,70.0
+STU188,Student 188,CSE,Database Management Systems,28,40,70.0
+STU191,Student 191,IT,Operating Systems,28,40,70.0
+STU199,Student 199,ECE,Database Management Systems,28,40,70.0
+STU018,Student 018,CSE,Professional Communication,34,48,70.83
+STU045,Student 045,IT,Data Structures,34,48,70.83
+STU057,Student 057,ECE,Professional Communication,34,48,70.83
+STU094,Student 094,ECE,Operating Systems,34,48,70.83
+STU142,Student 142,AIML,Operating Systems,34,48,70.83
+STU143,Student 143,CSE,Professional Communication,34,48,70.83
+STU017,Student 017,AIML,Operating Systems,32,45,71.11
+STU028,Student 028,CSE,Operating Systems,32,45,71.11
+STU033,Student 033,IT,Probability and Statistics,32,45,71.11
+STU049,Student 049,ECE,Operating Systems,32,45,71.11
+STU061,Student 061,ECE,Probability and Statistics,32,45,71.11
+STU076,Student 076,IT,Data Structures,32,45,71.11
+STU077,Student 077,AIML,Professional Communication,32,45,71.11
+STU096,Student 096,CSE,Probability and Statistics,32,45,71.11
+STU108,Student 108,ECE,Data Structures,32,45,71.11
+STU117,Student 117,IT,Operating Systems,32,45,71.11
+STU142,Student 142,AIML,Database Management Systems,32,45,71.11
+STU195,Student 195,CSE,Probability and Statistics,32,45,71.11
+STU200,Student 200,AIML,Data Structures,32,45,71.11
+STU014,Student 014,AIML,Operating Systems,30,42,71.43
+STU059,Student 059,AIML,Database Management Systems,30,42,71.43
+STU079,Student 079,CSE,Data Structures,30,42,71.43
+STU090,Student 090,ECE,Database Management Systems,30,42,71.43
+STU127,Student 127,AIML,Database Management Systems,30,42,71.43
+STU153,Student 153,IT,Data Structures,30,42,71.43
+STU164,Student 164,IT,Data Structures,30,42,71.43
+STU179,Student 179,ECE,Operating Systems,30,42,71.43
+STU195,Student 195,CSE,Data Structures,30,42,71.43
+STU195,Student 195,CSE,Operating Systems,30,42,71.43
+STU196,Student 196,ECE,Professional Communication,30,42,71.43
+STU020,Student 020,IT,Database Management Systems,36,50,72.0
+STU138,Student 138,CSE,Data Structures,36,50,72.0
+STU150,Student 150,CSE,Database Management Systems,36,50,72.0
+STU200,Student 200,AIML,Database Management Systems,36,50,72.0
+STU028,Student 028,CSE,Probability and Statistics,26,36,72.22
+STU031,Student 031,CSE,Data Structures,26,36,72.22
+STU066,Student 066,CSE,Data Structures,26,36,72.22
+STU068,Student 068,IT,Professional Communication,26,36,72.22
+STU097,Student 097,CSE,Operating Systems,26,36,72.22
+STU153,Student 153,IT,Database Management Systems,26,36,72.22
+STU022,Student 022,ECE,Database Management Systems,29,40,72.5
+STU064,Student 064,ECE,Professional Communication,29,40,72.5
+STU078,Student 078,IT,Professional Communication,29,40,72.5
+STU084,Student 084,AIML,Data Structures,29,40,72.5
+STU091,Student 091,AIML,Database Management Systems,29,40,72.5
+STU114,Student 114,CSE,Data Structures,29,40,72.5
+STU119,Student 119,AIML,Professional Communication,29,40,72.5
+STU134,Student 134,IT,Database Management Systems,29,40,72.5
+STU136,Student 136,AIML,Operating Systems,29,40,72.5
+STU140,Student 140,CSE,Operating Systems,29,40,72.5
+STU174,Student 174,AIML,Operating Systems,29,40,72.5
+STU189,Student 189,AIML,Professional Communication,29,40,72.5
+STU199,Student 199,ECE,Operating Systems,29,40,72.5
+STU021,Student 021,IT,Probability and Statistics,35,48,72.92
+STU052,Student 052,AIML,Operating Systems,35,48,72.92
+STU073,Student 073,IT,Operating Systems,35,48,72.92
+STU092,Student 092,IT,Probability and Statistics,35,48,72.92
+STU128,Student 128,ECE,Database Management Systems,35,48,72.92
+STU176,Student 176,IT,Probability and Statistics,35,48,72.92
+STU012,Student 012,ECE,Probability and Statistics,33,45,73.33
+STU040,Student 040,ECE,Operating Systems,33,45,73.33
+STU043,Student 043,IT,Data Structures,33,45,73.33
+STU068,Student 068,IT,Database Management Systems,33,45,73.33
+STU085,Student 085,CSE,Operating Systems,33,45,73.33
+STU095,Student 095,AIML,Operating Systems,33,45,73.33
+STU101,Student 101,CSE,Probability and Statistics,33,45,73.33
+STU150,Student 150,CSE,Operating Systems,33,45,73.33
+STU153,Student 153,IT,Probability and Statistics,33,45,73.33
+STU191,Student 191,IT,Professional Communication,33,45,73.33
+STU030,Student 030,CSE,Database Management Systems,31,42,73.81
+STU060,Student 060,AIML,Database Management Systems,31,42,73.81
+STU105,Student 105,ECE,Data Structures,31,42,73.81
+STU107,Student 107,ECE,Data Structures,31,42,73.81
+STU112,Student 112,ECE,Data Structures,31,42,73.81
+STU140,Student 140,CSE,Professional Communication,31,42,73.81
+STU174,Student 174,AIML,Data Structures,31,42,73.81
+STU196,Student 196,ECE,Data Structures,31,42,73.81
+STU033,Student 033,IT,Operating Systems,37,50,74.0
+STU042,Student 042,AIML,Database Management Systems,37,50,74.0
+STU083,Student 083,AIML,Data Structures,37,50,74.0
+STU083,Student 083,AIML,Professional Communication,37,50,74.0
+STU098,Student 098,AIML,Professional Communication,37,50,74.0
+STU183,Student 183,ECE,Probability and Statistics,37,50,74.0
