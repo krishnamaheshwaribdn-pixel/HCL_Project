@@ -19,6 +19,12 @@ from reportlab.platypus import (
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs" / "Student_Performance_Attendance_Report.pdf"
+REPOSITORY_URL = "https://github.com/krishnamaheshwaribdn-pixel/HCL_Project"
+DASHBOARD_URL = "https://krishnamaheshwaribdn-pixel.github.io/HCL_Project/"
+DASHBOARD_GUIDE_URL = (
+    "https://github.com/krishnamaheshwaribdn-pixel/HCL_Project/blob/main/"
+    "powerbi/DAX_MEASURES.md"
+)
 
 
 def moneyless(value):
@@ -100,6 +106,22 @@ def build_report():
         Paragraph(
             "This report summarizes the synthetic student marks and attendance dataset "
             "using Python analysis and SQL-style reporting.",
+            styles["Normal"],
+        ),
+        Paragraph(
+            f"<b>Project repository:</b> {REPOSITORY_URL}",
+            styles["Normal"],
+        ),
+        Paragraph(
+            "<b>Originality declaration:</b> This report and its synthetic dataset were "
+            "created for this project. No real institutional records or third-party "
+            "project report text have been copied.",
+            styles["Normal"],
+        ),
+        Paragraph(
+            "<b>Live dashboard:</b> <link href='{}' color='#2D73B8'>Open the interactive dashboard</link>. "
+            "The <link href='{}' color='#2D73B8'>Power BI setup guide</link> includes "
+            "the measures and report setup instructions.".format(DASHBOARD_URL, DASHBOARD_GUIDE_URL),
             styles["Normal"],
         ),
         Spacer(1, 10),

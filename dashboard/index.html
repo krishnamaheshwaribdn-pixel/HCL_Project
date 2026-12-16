@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive student performance and attendance dashboard using synthetic project data.">
+  <title>Student Performance Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #183a67;
+      --blue: #2d73b8;
+      --teal: #159e9a;
+      --ink: #17283e;
+      --muted: #65758b;
+      --line: #e2e9f1;
+      --surface: #fff;
+      --page: #f3f6fa;
+      --danger: #b54747;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--page); }
+    header {
+      color: #fff;
+      background: linear-gradient(115deg, #17365f, #236f91);
+      padding: 28px max(24px, calc((100% - 1220px) / 2));
+    }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    h1 { margin: 0 0 7px; font-size: clamp(22px, 3vw, 32px); }
+    .subtitle { margin: 0; color: #d7e8f5; font-size: 14px; }
+    .badge {
+      flex: 0 0 auto; border: 1px solid #ffffff66; border-radius: 999px;
+      padding: 8px 12px; color: #e3f7f2; font-size: 12px; font-weight: 700;
+    }
+    main { max-width: 1220px; margin: 24px auto; padding: 0 20px 36px; }
+    .toolbar, .card {
+      border: 1px solid var(--line); border-radius: 14px; background: var(--surface);
+      box-shadow: 0 5px 18px #183a670a;
+    }
+    .toolbar { display: flex; align-items: end; gap: 14px; flex-wrap: wrap; padding: 16px; }
+    label { display: grid; gap: 6px; color: var(--muted); font-size: 12px; font-weight: 700; }
+    select, input {
+      min-width: 165px; border: 1px solid #cbd6e2; border-radius: 8px;
+      background: #fff; padding: 10px 11px; color: var(--ink); font: inherit;
+    }
+    input { min-width: 220px; }
+    button {
+      border: 0; border-radius: 8px; background: var(--navy); color: white;
+      padding: 11px 15px; font: inherit; font-weight: 700; cursor: pointer;
+    }
+    button:hover { background: var(--blue); }
+    .note { margin-left: auto; color: var(--muted); font-size: 12px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 16px 0; }
+    .kpi { padding: 18px; }
+    .kpi-label { color: var(--muted); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+    .kpi-value { margin-top: 9px; color: var(--navy); font-size: 27px; font-weight: 750; }
+    .grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 16px; margin: 16px 0; }
+    .card { min-width: 0; padding: 18px; }
+    h2 { margin: 0 0 5px; font-size: 17px; }
+    .hint { margin: 0 0 17px; color: var(--muted); font-size: 12px; }
+    .bar-row { display: grid; grid-template-columns: minmax(100px, 1.2fr) 3fr 52px; gap: 10px; align-items: center; margin: 13px 0; }
+    .bar-label { overflow: hidden; color: #334860; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+    .bar-track { height: 11px; overflow: hidden; border-radius: 8px; background: #e9eff5; }
+    .bar-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--blue), var(--teal)); }
+    .bar-value { color: var(--muted); font-size: 12px; text-align: right; }
+    .dept-list { display: grid; gap: 11px; }
+    .dept-row { display: grid; grid-template-columns: 55px 1fr 55px; gap: 10px; align-items: center; font-size: 12px; }
+    .dept-track { height: 9px; overflow: hidden; border-radius: 7px; background: #e9eff5; }
+    .dept-fill { height: 100%; border-radius: inherit; background: var(--teal); }
+    .dept-score { text-align: right; font-weight: 700; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th { padding: 10px 9px; color: var(--muted); background: #f7f9fc; text-align: left; white-space: nowrap; }
+    td { padding: 10px 9px; border-top: 1px solid #edf1f5; white-space: nowrap; }
+    tbody tr:hover { background: #f8fbff; }
+    .risk { color: var(--danger); font-weight: 700; }
+    .empty { padding: 20px; color: var(--muted); text-align: center; }
+    footer { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-top: 14px; color: var(--muted); font-size: 11px; }
+    a { color: var(--blue); }
+    @media (max-width: 800px) {
+      .kpis { grid-template-columns: repeat(2, 1fr); }
+      .grid { grid-template-columns: 1fr; }
+      .note { width: 100%; margin-left: 0; }
+    }
+    @media (max-width: 480px) {
+      header { padding: 22px 18px; }
+      .header-inner { align-items: start; flex-direction: column; }
+      main { padding: 0 12px 24px; }
+      .kpis { gap: 9px; }
+      .kpi { padding: 13px; }
+      .kpi-value { font-size: 22px; }
+      select, input { width: 100%; }
+      label { width: 100%; }
+      .bar-row { grid-template-columns: 100px 1fr 45px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>Student Performance &amp; Attendance</h1>
+        <p class="subtitle">Academic overview · 200 synthetic students · 5 subjects</p>
+      </div>
+      <span class="badge">SYNTHETIC DEMONSTRATION DATA</span>
+    </div>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="Dashboard filters">
+      <label>Department
+        <select id="department"><option value="">All departments</option></select>
+      </label>
+      <label>Subject
+        <select id="subject"><option value="">All subjects</option></select>
+      </label>
+      <label>Find student
+        <input id="search" type="search" placeholder="Name or student ID">
+      </label>
+      <button id="reset" type="button">Reset filters</button>
+      <span class="note">Low-attendance threshold: below 75%</span>
+    </section>
+    <section class="kpis" aria-label="Key metrics">
+      <article class="card kpi"><div class="kpi-label">Students in view</div><div class="kpi-value" id="kpi-students">—</div></article>
+      <article class="card kpi"><div class="kpi-label">Average marks</div><div class="kpi-value" id="kpi-marks">—</div></article>
+      <article class="card kpi"><div class="kpi-label">Average attendance</div><div class="kpi-value" id="kpi-attendance">—</div></article>
+      <article class="card kpi"><div class="kpi-label">Pass rate</div><div class="kpi-value" id="kpi-pass">—</div></article>
+    </section>
+    <section class="grid">
+      <article class="card">
+        <h2>Subject performance</h2>
+        <p class="hint">Average marks by subject for the selected department. Absent marks count as zero in the average.</p>
+        <div id="subject-chart"></div>
+      </article>
+      <article class="card">
+        <h2>Department comparison</h2>
+        <p class="hint">Average student marks; all departments are shown for context.</p>
+        <div id="department-chart" class="dept-list"></div>
+      </article>
+    </section>
+    <section class="card">
+      <h2>Student results</h2>
+      <p class="hint" id="student-hint">Filtered by department and subject; sorted by average marks.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rank</th><th>Student</th><th>Department</th><th>Subject</th><th>Marks</th><th>Attendance</th><th>Result</th></tr></thead>
+          <tbody id="student-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="card" style="margin-top:16px">
+      <h2>Attendance watchlist</h2>
+      <p class="hint" id="watchlist-hint">Student-subject records below the 75% project threshold.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Student</th><th>Department</th><th>Subject</th><th>Attendance</th></tr></thead>
+          <tbody id="watchlist-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>
+      <span>Generated from this project's analysis outputs. Synthetic data only; not for institutional decisions.</span>
+      <a href="https://github.com/krishnamaheshwaribdn-pixel/HCL_Project" rel="noopener">Project source on GitHub</a>
+    </footer>
+  </main>
+  <script>
+    const formatPct = value => `${Number(value || 0).toFixed(1)}%`;
+    const average = values => values.length ? values.reduce((total, value) => total + value, 0) / values.length : 0;
+    const cell = (row, value, className = "") => {
+      const td = document.createElement("td");
+      td.textContent = value;
+      if (className) td.className = className;
+      row.append(td);
+    };
+
+    fetch("./data.json")
+      .then(response => {
+        if (!response.ok) throw new Error(`Could not load dashboard data (${response.status})`);
+        return response.json();
+      })
+      .then(data => initialize(data))
+      .catch(error => {
+        document.querySelector("main").replaceChildren(
+          Object.assign(document.createElement("p"), { textContent: error.message })
+        );
+      });
+
+    function initialize(data) {
+      const deptSelect = document.getElementById("department");
+      const subjectSelect = document.getElementById("subject");
+      const search = document.getElementById("search");
+      const departments = [...new Set(data.students.map(student => student.department))].sort();
+      departments.forEach(dept => deptSelect.add(new Option(dept, dept)));
+      data.subjects.forEach(subject => subjectSelect.add(new Option(subject.subject_name, subject.subject_id)));
+      [deptSelect, subjectSelect].forEach(select => select.addEventListener("change", () => render(data)));
+      search.addEventListener("input", () => render(data));
+      document.getElementById("reset").addEventListener("click", () => {
+        deptSelect.value = "";
+        subjectSelect.value = "";
+        search.value = "";
+        render(data);
+      });
+      render(data);
+    }
+
+    function render(data) {
+      const department = document.getElementById("department").value;
+      const subjectId = document.getElementById("subject").value;
+      const query = document.getElementById("search").value.trim().toLowerCase();
+      const filtered = data.details.filter(row =>
+        (!department || row.department === department) &&
+        (!subjectId || row.subject_id === subjectId)
+      );
+      const byStudent = new Map();
+      filtered.forEach(row => {
+        if (!byStudent.has(row.student_id)) byStudent.set(row.student_id, []);
+        byStudent.get(row.student_id).push(row);
+      });
+      const results = [...byStudent.entries()].map(([studentId, rows]) => ({
+        student_id: studentId,
+        student_name: rows[0].student_name,
+        department: rows[0].department,
+        average_marks: average(rows.map(row => Number(row.score_for_average || 0))),
+        attendance_pct: average(rows.map(row => Number(row.attendance_pct || 0))),
+        pass_rate: rows.filter(row => row.pass_flag).length / rows.length * 100,
+        rows
+      })).sort((a, b) => b.average_marks - a.average_marks || a.student_id.localeCompare(b.student_id));
+
+      document.getElementById("kpi-students").textContent = results.length.toLocaleString();
+      document.getElementById("kpi-marks").textContent = formatPct(average(results.map(row => row.average_marks)));
+      document.getElementById("kpi-attendance").textContent = formatPct(average(results.map(row => row.attendance_pct)));
+      document.getElementById("kpi-pass").textContent = formatPct(filtered.length ? filtered.filter(row => row.pass_flag).length / filtered.length * 100 : 0);
+
+      renderSubjects(data, department);
+      renderDepartments(data);
+      renderStudents(results.filter(row =>
+        !query || row.student_id.toLowerCase().includes(query) || row.student_name.toLowerCase().includes(query)
+      ), subjectId);
+      renderWatchlist(filtered);
+    }
+
+    function renderSubjects(data, department) {
+      const container = document.getElementById("subject-chart");
+      container.replaceChildren();
+      data.subjects.forEach(subject => {
+        const rows = data.details.filter(row =>
+          row.subject_id === subject.subject_id && (!department || row.department === department)
+        );
+        const score = average(rows.map(row => Number(row.score_for_average || 0)));
+        const line = document.createElement("div");
+        line.className = "bar-row";
+        const label = document.createElement("span");
+        label.className = "bar-label";
+        label.textContent = subject.subject_name;
+        const track = document.createElement("div");
+        track.className = "bar-track";
+        const fill = document.createElement("div");
+        fill.className = "bar-fill";
+        fill.style.width = `${Math.max(0, Math.min(score, 100))}%`;
+        track.append(fill);
+        const value = document.createElement("span");
+        value.className = "bar-value";
+        value.textContent = `${score.toFixed(1)}%`;
+        line.append(label, track, value);
+        container.append(line);
+      });
+    }
+
+    function renderDepartments(data) {
+      const container = document.getElementById("department-chart");
+      container.replaceChildren();
+      const groups = new Map();
+      data.students.forEach(student => {
+        if (!groups.has(student.department)) groups.set(student.department, []);
+        groups.get(student.department).push(Number(student.average_marks || 0));
+      });
+      [...groups.entries()].sort((a, b) => average(b[1]) - average(a[1])).forEach(([name, scores]) => {
+        const score = average(scores);
+        const row = document.createElement("div");
+        row.className = "dept-row";
+        const label = document.createElement("span");
+        label.textContent = name;
+        const track = document.createElement("div");
+        track.className = "dept-track";
+        const fill = document.createElement("div");
+        fill.className = "dept-fill";
+        fill.style.width = `${Math.max(0, Math.min(score, 100))}%`;
+        track.append(fill);
+        const value = document.createElement("span");
+        value.className = "dept-score";
+        value.textContent = `${score.toFixed(1)}%`;
+        row.append(label, track, value);
+        container.append(row);
+      });
+    }
+
+    function renderStudents(results, subjectId) {
+      const body = document.getElementById("student-rows");
+      body.replaceChildren();
+      const displayed = results.slice(0, 100);
+      document.getElementById("student-hint").textContent =
+        `Showing ${displayed.length} of ${results.length} matching students, sorted by average marks.`;
+      displayed.forEach((student, index) => {
+        const row = document.createElement("tr");
+        const subjectName = student.rows[0].subject_name;
+        const result = student.rows.every(item => item.pass_flag) ? "Pass" : "Review";
+        cell(row, String(index + 1));
+        cell(row, `${student.student_name} (${student.student_id})`);
+        cell(row, student.department);
+        cell(row, subjectId ? subjectName : `${student.rows.length} subjects`);
+        cell(row, formatPct(student.average_marks));
+        cell(row, formatPct(student.attendance_pct), student.attendance_pct < 75 ? "risk" : "");
+        cell(row, result);
+        body.append(row);
+      });
+      if (!results.length) body.innerHTML = '<tr><td class="empty" colspan="7">No students match these filters.</td></tr>';
+    }
+
+    function renderWatchlist(rows) {
+      const riskRows = rows.filter(row => Number(row.attendance_pct) < 75)
+        .sort((a, b) => Number(a.attendance_pct) - Number(b.attendance_pct));
+      const watchlist = riskRows.slice(0, 25);
+      document.getElementById("watchlist-hint").textContent =
+        `Showing ${watchlist.length} of ${riskRows.length} low-attendance records, below the 75% project threshold.`;
+      const body = document.getElementById("watchlist-rows");
+      body.replaceChildren();
+      watchlist.forEach(item => {
+        const row = document.createElement("tr");
+        cell(row, `${item.student_name} (${item.student_id})`);
+        cell(row, item.department);
+        cell(row, item.subject_name);
+        cell(row, formatPct(item.attendance_pct), "risk");
+        body.append(row);
+      });
+      if (!watchlist.length) body.innerHTML = '<tr><td class="empty" colspan="4">No low-attendance records for these filters.</td></tr>';
+    }
+  </script>
+</body>
+</html>

@@ -2,6 +2,9 @@
 
 A complete academic analytics project using Python, Oracle SQL/PLSQL and Power BI. The project follows Project No. 12 in the supplied project list.
 
+**GitHub repository:** https://github.com/krishnamaheshwaribdn-pixel/HCL_Project
+**Interactive dashboard:** https://krishnamaheshwaribdn-pixel.github.io/HCL_Project/
+
 ## Quick start (Python)
 1. Install Python 3.10 or newer.
 2. Open a terminal in this folder.
@@ -22,6 +25,9 @@ Follow `sql/README_LOAD_DATA.md`. Load the CSVs in the order listed, then run th
 
 ## Power BI setup
 Run the Python script first. In Power BI Desktop, use **Get Data → Text/CSV** and import the files from `outputs/`. Follow `powerbi/DAX_MEASURES.md` to create measures and the three report pages. Save the finished report as `Student_Performance_Attendance.pbix`. A `.pbix` file is not generated automatically because it must be authored and saved in Power BI Desktop.
+
+## Web dashboard
+The interactive, static dashboard is in `dashboard/`. It uses the project’s synthetic analysis outputs and supports department/subject filters, student search, result summaries and an attendance watchlist. To rebuild its data locally, run `python python/build_dashboard_data.py` and serve the `dashboard/` folder with a local web server. The GitHub Actions workflow deploys it to GitHub Pages when dashboard or output files change on `main`.
 
 ## Important data note
 All student records are synthetic and generated with a fixed random seed for reproducibility. Names and IDs do not identify real people. The attendance threshold (75%) and grade bands are demonstration assumptions and should be checked against the college's official policy before real use.

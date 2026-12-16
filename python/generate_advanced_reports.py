@@ -16,6 +16,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 DASHBOARD_PDF = DOCS / "2500321530098_KrishnaMaheshwari_Student_Performance_Dashboard.pdf"
 PROOF_PDF = DOCS / "01_Dataset_Proof_and_Metadata_Report.pdf"
+REPOSITORY_URL = "https://github.com/krishnamaheshwaribdn-pixel/HCL_Project"
+DASHBOARD_URL = "https://krishnamaheshwaribdn-pixel.github.io/HCL_Project/"
+DASHBOARD_GUIDE_URL = (
+    "https://github.com/krishnamaheshwaribdn-pixel/HCL_Project/blob/main/"
+    "powerbi/DAX_MEASURES.md"
+)
 
 NAVY = colors.HexColor("#183A67")
 BLUE = colors.HexColor("#2D73B8")
@@ -178,9 +184,16 @@ def generate_dashboard_report():
         ["Domain", "HR and Education"],
         ["Evaluation Institution", "HCLTech Career Shaper"],
         ["Submission Date", "15 December 2026"],
+        ["Project Repository", REPOSITORY_URL],
+        ["Live Dashboard", DASHBOARD_URL],
     ], columns=["Field", "Information"])
     story += [
         make_table(candidate, widths=[2.1 * inch, 5.1 * inch]),
+        Paragraph(
+            "<b>Interactive dashboard:</b> <link href='{}' color='#2D73B8'>Open the live dashboard</link>"
+            .format(DASHBOARD_URL),
+            styles["Normal"],
+        ),
         Spacer(1, 14),
         kpi_table([
             (len(students), "TOTAL STUDENTS"),
@@ -301,6 +314,12 @@ def generate_dashboard_report():
         Paragraph(
             "The Oracle-compatible design uses four related tables. SQLite is used locally "
             "for portable execution; the SQL and data models remain compatible with Oracle concepts.",
+            styles["Normal"],
+        ),
+        Paragraph(
+            "<b>Dashboard access:</b> Use the <link href='{}' color='#2D73B8'>live interactive dashboard</link>. "
+            "The <link href='{}' color='#2D73B8'>Power BI setup guide</link> documents "
+            "the model measures and report setup.".format(DASHBOARD_URL, DASHBOARD_GUIDE_URL),
             styles["Normal"],
         ),
         Paragraph("<b>4.1 Database Tables</b>", styles["Heading2"]),
@@ -429,8 +448,17 @@ def generate_proof_report():
         ["Source Status", "Synthetic demonstration data; not real institutional records"],
         ["Primary Files", "students.csv, subjects.csv, marks.csv, attendance.csv"],
         ["Source Location", str(ROOT / "data")],
+        ["Project Repository", REPOSITORY_URL],
+        ["Live Dashboard", DASHBOARD_URL],
+        ["Originality Declaration", "The source files were created for this project; no third-party dataset or copied report text is used."],
     ], columns=["Field", "Metadata"])
     story += [make_table(identity, widths=[2.0 * inch, 5.2 * inch])]
+    story += [Paragraph(
+        "<b>Interactive dashboard:</b> <link href='{}' color='#2D73B8'>Open the live dashboard</link>. "
+        "See the <link href='{}' color='#2D73B8'>dashboard setup guide</link> for details."
+        .format(DASHBOARD_URL, DASHBOARD_GUIDE_URL),
+        styles["Normal"],
+    )]
     story += [Paragraph("<b>2. CORE DATASET METRICS &amp; DISTRIBUTIONS</b>", styles["Heading2"])]
     metrics = pd.DataFrame([
         ["Total Students", len(students), "Synthetic unique student records"],

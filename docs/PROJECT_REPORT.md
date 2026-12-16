@@ -3,6 +3,8 @@
 **Project domain:** HR and Education  
 **Technology:** Python, Oracle SQL/PLSQL, Power BI  
 **Dataset:** Synthetic demonstration data generated for this project (not real institutional records).
+**Project repository:** https://github.com/krishnamaheshwaribdn-pixel/HCL_Project
+**Originality and source declaration:** The CSV data and project report are the original work of this project. The dataset is synthetic and was generated for academic demonstration; no real institutional records or third-party report text have been copied.
 
 ## 1. Abstract
 This project combines student assessment results and attendance records to give an academic department a single view of class performance. Python prepares and validates the data, Oracle stores it in related tables and applies a grade procedure, and Power BI presents class-level and student-level indicators. The dashboard is intended to help faculty identify students who may need academic support or attendance follow-up.
